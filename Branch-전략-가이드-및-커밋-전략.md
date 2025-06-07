@@ -41,7 +41,6 @@
 - 작업 완료 후 dev 브랜치로 병합
 
 ## 브랜치 워크플로우
-
 ```mermaid
 graph TD
     subgraph "🌟 Main Branch (Production)"
@@ -99,7 +98,7 @@ graph TD
     style F3 fill:#e1f5fe
     style F4 fill:#fff3e0
     style H1 fill:#ffebee
-``
+```
 
 # 개발 프로세스
 ## 1. 이슈 생성 및 브랜치 생성
